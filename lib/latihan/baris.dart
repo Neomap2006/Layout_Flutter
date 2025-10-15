@@ -7,7 +7,7 @@ class LatihanBaris extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Latihan Baris"),
+        title: Text("Latihan Membuat Baris"),
         backgroundColor: Colors.amber,
         foregroundColor: Colors.white,
       ),

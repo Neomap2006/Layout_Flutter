@@ -1,8 +1,8 @@
-import 'package:latihan_flutter/tugas/Quiz.dart';
 import 'package:flutter/material.dart';
+import 'package:latihan_flutter/latihan/List2.dart';
 
 void main(List<String> args) {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -10,6 +10,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(title: "Quiz Layout", home: Layout());
+    return const MaterialApp(title: "nama dan usia", home:List2());
   }
 }
