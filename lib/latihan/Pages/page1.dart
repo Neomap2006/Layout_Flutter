@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:latihan_flutter/latihan/Pages/page1.dart';
 
 class Page1 extends StatelessWidget {
   const Page1({super.key});
